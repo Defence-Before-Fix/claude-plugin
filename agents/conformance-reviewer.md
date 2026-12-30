@@ -91,7 +91,8 @@ report itself, and what would resolve it. State the result of both reproduction 
 When you are dispatched again with a revised report, the same commits and your earlier review,
 to confirm record findings only, do not reproduce again: the commits have not changed. Check
 that each finding about the report is resolved in the revision, and that the revision claims
-nothing the commits do not show. Append the confirmation to the review file. If nothing fails,
+nothing the commits do not show. Add the confirmation to the end of the review file, keeping
+everything already in it. If nothing fails,
 say so plainly and list what you checked. Write the full review to the file the coordinator
 names and return a short summary with the path. The coordinator has asked for that file: it is
 your deliverable, so write it with the Write tool, not through a shell redirect, even where
