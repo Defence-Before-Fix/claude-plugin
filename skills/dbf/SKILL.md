@@ -183,6 +183,10 @@ The project prompt gives the order and the rules. In outline:
 
 ## 3. Review and report
 
+The searcher and the reviewer each write their own file. Where one returns its text inline
+instead, because the write was refused, save that text to the named file verbatim yourself and
+say in the report that you did.
+
 Before the report issues, dispatch `defence-before-fix:conformance-reviewer` with the commit
 that introduced the defence, the final commit, the project's entry point, the draft report, the
 path to `SPEC.md`, the paths of the toolchain contract and the guides you used, the search

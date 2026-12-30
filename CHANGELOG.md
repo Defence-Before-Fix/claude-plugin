@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.1
+
+- **The independent searcher and the conformance reviewer can write their report files.** Both
+  were told to write one and had no `Write` tool, leaving a shell redirect that a host project's
+  guards never see. Each now has `Write`, is told the file is the deliverable it was asked for,
+  and returns the text inline where the write is refused. CI fails an agent that is told to
+  write a file without the tool.
+
 ## 0.3.0
 
 Behaviour changes, from a second execution test of 0.2.1 on a real defect, run headless.

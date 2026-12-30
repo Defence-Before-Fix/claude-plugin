@@ -21,8 +21,12 @@ jobs:
           claude plugin validate .claude-plugin/marketplace.json --strict
           claude plugin validate skills --strict
           claude plugin validate agents --strict
-      - name: Shellcheck the refresh script
-        run: shellcheck skills/dbf/scripts/refresh-spec.bash
+      - name: Shellcheck the scripts
+        run: shellcheck skills/dbf/scripts/refresh-spec.bash scripts/*.bash
+      - name: Plugin and marketplace manifests declare the same version
+        run: bash scripts/check-manifest-versions.bash
+      - name: Agents told to write a file have the Write tool
+        run: bash scripts/check-agent-tools.bash
       - name: Refresh script resolves offline from the vendored snapshot
         run: |
           out="$(DBF_SPEC_OFFLINE=1 bash skills/dbf/scripts/refresh-spec.bash)"
